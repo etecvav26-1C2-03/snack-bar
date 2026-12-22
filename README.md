@@ -1,5 +1,7 @@
 # Snack Bar System
 
+[Português](README.pt-BR.md)
+
 A command-line system to manage a snack bar: product registration, stock control, orders, and sales reports. Built in pure Python (standard library only), with data persisted in a JSON file.
 
 > School project developed at **ETEC Vasco Antonio Venchiarutti** (Systems Development technical course).
@@ -39,7 +41,7 @@ A command-line system to manage a snack bar: product registration, stock control
 ## How to run
 
 ```bash
-git clone https://github.com/felipebsa/snack-bar.git
+git clone https://github.com/etecvav26-1C2-03/snack-bar.git
 cd snack-bar
 python main.py
 ```
