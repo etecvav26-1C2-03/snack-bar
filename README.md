@@ -123,6 +123,8 @@ snack-bar/
 
 ---
 
-## Author
+## Authors
 
 **Felipe Barbosa Santos** · [GitHub](https://github.com/felipebsa) · [LinkedIn](https://www.linkedin.com/in/felipe-barbosa-santos-b402a33a8/)
+
+**Gabriel Fernandes Barbarini** · [GitHub](https://github.com/FeLaLost)

@@ -72,4 +72,4 @@ O menu do programa é em inglês. Detalhes dos arquivos gerados estão no [READM
 ## Créditos
 
 - Felipe Barbosa Santos
-- TODO: conferir se mais alguém participou deste projeto.
+- Gabriel Fernandes Barbarini
